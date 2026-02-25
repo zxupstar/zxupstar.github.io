@@ -1,62 +1,82 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <!--
 	Identity by HTML5 UP
 	html5up.net
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>I'm Zhang Star!</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<title>Face Recognition Demo - Zhang Star</title>
+		<meta name="description" content="Face recognition demo video by Zhang Star - showcasing computer vision and AI project work." />
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href="https://zxupstar.github.io/video.html" />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="video.other" />
+		<meta property="og:title" content="Face Recognition Demo - Zhang Star" />
+		<meta property="og:description" content="Face recognition demo video by Zhang Star." />
+		<meta property="og:url" content="https://zxupstar.github.io/video.html" />
+		<meta property="og:image" content="https://zxupstar.github.io/images/index.jpg" />
+
+		<!-- Favicon & Theme -->
+		<link rel="icon" type="image/jpeg" href="images/index.jpg" />
+		<link rel="apple-touch-icon" href="images/index.jpg" />
+		<meta name="theme-color" content="#ff7496" />
+
+		<!-- Preconnect & Preload -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="preload" as="image" href="images/index.jpg" />
+
+		<!-- Styles -->
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
-			<div id="wrapper">
+		<div id="wrapper">
 
-				<!-- Main -->
-					<section id="main">
-						<header>
-							<span class="avatar">
-								<a href="https://zxupstar.github.io/">
-								<img src="images/index.jpg" alt="" />
-								</a>
-							</span>
-							<h1>Face Recognition Demo</h1>
-							
-						</header>
+			<!-- Main -->
+			<section id="main" role="main">
+				<header>
+					<span class="avatar">
+						<a href="https://zxupstar.github.io/" aria-label="Home">
+							<img src="images/index.jpg" alt="Zhang Star avatar" width="128" height="128" />
+						</a>
+					</span>
+					<h1>Face Recognition Demo</h1>
+				</header>
+			</section>
 
-						
-					</section>
-					<footer>
-						<video controls="controls" autoplay="true">
-							<source src="video/video.MP4" type="video/MP4" />
-							Your browser does not support the <code>video</code> element.
-						</video>
-					</footer>
-					
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="copyright">
-							<ul><li>Programmers spend 90% of their life time programming </li></ul>
-							<ul><li>and the remaining 10% living in the world.</li></ul>
-							<li>&copy; Zhang Xing </li>
-							<li>Design: <a href="">HTML5</a></li>
-						</ul>
-					</footer>
+			<!-- Video -->
+			<footer>
+				<video controls autoplay muted playsinline preload="metadata" aria-label="Face recognition demo video">
+					<source src="video/video.MP4" type="video/mp4" />
+					Your browser does not support the <code>video</code> element.
+				</video>
+			</footer>
 
-			</div>
+			<!-- Footer -->
+			<footer id="footer">
+				<ul class="copyright">
+					<li>Programmers spend 90% of their life time programming</li>
+					<li>and the remaining 10% living in the world.</li>
+					<li>&copy; Zhang Xing</li>
+					<li>Design: <a href="https://html5up.net" rel="noopener noreferrer" target="_blank">HTML5 UP</a></li>
+				</ul>
+			</footer>
+
+		</div>
 
 		<!-- Scripts -->
-			<script>
-				if ('addEventListener' in window) {
-					window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-preload\b/, ''); });
-					document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
-				}
-			</script>
+		<script>
+			window.addEventListener('load', function() {
+				document.body.className = document.body.className.replace(/\bis-preload\b/, '');
+			});
+		</script>
 
 	</body>
 </html>

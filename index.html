@@ -1,67 +1,86 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <!--
 	Identity by HTML5 UP
 	html5up.net
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>I'm Zhang Star!</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<title>Zhang Star - ACMer | Developer Portfolio</title>
+		<meta name="description" content="Personal portfolio of Zhang Star (Zhang Xing) - ACMer, developer, and language enthusiast studying at Shibaura Institute of Technology." />
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href="https://zxupstar.github.io/" />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Zhang Star - ACMer | Developer Portfolio" />
+		<meta property="og:description" content="Personal portfolio of Zhang Star (Zhang Xing) - ACMer, developer, and language enthusiast." />
+		<meta property="og:url" content="https://zxupstar.github.io/" />
+		<meta property="og:image" content="https://zxupstar.github.io/images/index.jpg" />
+
+		<!-- Favicon & Theme -->
+		<link rel="icon" type="image/jpeg" href="images/index.jpg" />
+		<link rel="apple-touch-icon" href="images/index.jpg" />
+		<meta name="theme-color" content="#ff7496" />
+
+		<!-- Preconnect & Preload -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="preload" as="image" href="images/index.jpg" />
+
+		<!-- Styles -->
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
-			<div id="wrapper">
+		<div id="wrapper">
 
-				<!-- Main -->
-					<section id="main">
-						<header>
+			<!-- Main -->
+			<section id="main" role="main">
+				<header>
+					<span class="avatar">
+						<a href="https://zxupstar.github.io/" aria-label="Home">
+							<img src="images/index.jpg" alt="Zhang Star avatar" width="128" height="128" />
+						</a>
+					</span>
+					<h1>I'm Zhang Star!</h1>
+					<p>ACMer</p>
+					<p>Car / Game</p>
+					<p>Language (Human Or Machine)</p>
+				</header>
 
-							<span class="avatar">
-								<a href="https://zxupstar.github.io/">
-								<img src="images/index.jpg" alt="" />
-								</a>
-							</span>
-							<h1>I'm Zhang Star!</h1>
-							<p> ACMer </p>
-							<p>Car / Game</p>
-							<p>Language (Human Or Machine) </p>
-						</header>
+				<footer>
+					<ul class="icons">
+						<li><a href="https://github.com/zxupstar" class="icon brands fa-github" aria-label="GitHub" rel="noopener noreferrer" target="_blank"></a>github</li>
+						<li><a href="https://www.cnblogs.com/upstart/" class="icon brands fa-blogger" aria-label="Blog" rel="noopener noreferrer" target="_blank"></a>blog</li>
+						<li><a href="video.html" class="icon brands fa-youtube-square" aria-label="Demo video"></a>demo</li>
+						<li><a href="https://www.zhihu.com/people/kai-shuan-yao-leng-cang/answers" class="icon brands fa-zhihu" aria-label="Zhihu" rel="noopener noreferrer" target="_blank"></a>zhihu</li>
+						<li><a href="https://vjudge.net/status/#un=upstar&OJId=All&probNum=&res=1&orderBy=run_id&language=" class="icon brands fa-free-code-camp" aria-label="Coding submissions" rel="noopener noreferrer" target="_blank"></a>code</li>
+						<li><a href="isme.html" class="icon brands fa-telegram-plane" aria-label="About me"></a>about</li>
+					</ul>
+				</footer>
+			</section>
 
-						<footer>
-							<ul class="icons">
-								
-								<li><a href="https://github.com/zxupstar" class="icon brands fa-github"></a>github</li>
-								<li><a href="https://www.cnblogs.com/upstart/" class="icon brands fa-blogger"></a>blog</li>
-								<li><a href="video.html" class="icon brands fa-youtube-square"></a>demo</li>
-								<li><a href="https://www.zhihu.com/people/kai-shuan-yao-leng-cang/answers" class="icon brands fa-zhihu"></a>zhihu</li>
-								<li><a href="https://vjudge.net/status/#un=upstar&OJId=All&probNum=&res=1&orderBy=run_id&language=" class="icon brands fa-free-code-camp"></a>code</li>
-								<li><a href="isme.html" class="icon brands fa-telegram-plane"></a>about</li>
-							</ul>
-						</footer>
-					</section>
+			<!-- Footer -->
+			<footer id="footer">
+				<ul class="copyright">
+					<li>&copy; Zhang Xing</li>
+					<li>Identity by: <a href="https://html5up.net" rel="noopener noreferrer" target="_blank">HTML5 UP</a></li>
+				</ul>
+			</footer>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="copyright">
-							<li>&copy; Zhang Xing </li>
-							<li>Identity by: <a href="">HTML5 UP</a></li>
-						</ul>
-					</footer>
-
-			</div>
+		</div>
 
 		<!-- Scripts -->
-			<script>
-				if ('addEventListener' in window) {
-					window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-preload\b/, ''); });
-					document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
-				}
-			</script>
+		<script>
+			window.addEventListener('load', function() {
+				document.body.className = document.body.className.replace(/\bis-preload\b/, '');
+			});
+		</script>
 
 	</body>
 </html>

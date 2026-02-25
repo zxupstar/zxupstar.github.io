@@ -1,0 +1,12 @@
+# Normalize line endings to LF on checkout
+* text=auto eol=lf
+
+# Binary files
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.MP4 binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
